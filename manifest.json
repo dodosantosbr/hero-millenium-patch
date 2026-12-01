@@ -77,7 +77,7 @@
     },
     {
       "path": "data/tb_cashshop.tbl",
-      "hash": "c5184d18ebd83b447c47ff6510745276d5cabc5ba13116a478c65dab96db7b1b",
+      "hash": "667e0733bc6737f96a0e4a376491396655319ec3ea94e51a49e1cafa167f4580",
       "size": 34718
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "path": "data/tb_ItemTable_Normal.tbl",
-      "hash": "7428b045e1d9cc6a51623533a41869b35687ab349ee470ac051c61fd2d3c4224",
+      "hash": "c00375ea93aa783a0c3f0991fb8d78fcdeeee05b15fbc8db9bde680eca7db751",
       "size": 11664816
     },
     {
@@ -467,13 +467,13 @@
     },
     {
       "path": "data/tb_ShopTable.tbl",
-      "hash": "fc78ea5534c9685ff03f3309b0ddfb50cae08c9480e8c39d87929f7c00f7a585",
-      "size": 8752
+      "hash": "c3e8c7e59ee0111f8d406dad42e09ec5fe710e6a788118170456d088f023ecb5",
+      "size": 8880
     },
     {
       "path": "data/tb_ShopTable_Item.tbl",
-      "hash": "31fe7616d69ce8277823bfd7025622baafa07ce5d42e796009f3e9c84e8228d9",
-      "size": 2731
+      "hash": "77c93af5d06db06e070cb0d0cd26400d258839d8bcdd317d7d878e8407cf8f85",
+      "size": 2770
     },
     {
       "path": "data/tb_Shop_Table_Pet.tbl",
