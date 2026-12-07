@@ -699,6 +699,1066 @@
       "path": "world/GameMap/nuran_zone.pod",
       "hash": "2ad766c97475b2991703a6297879387fb6c2a1e9446fc6627541625bed8febb5",
       "size": 528400
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01.n3shape",
+      "hash": "e5fe9aa587bd7fbbd94f9edae330e9be9b15addec00d565f6ab581f736d31bee",
+      "size": 4541
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01.n3vmesh",
+      "hash": "0c35277a7479a558e385d5d503bddf6a206820e270a6f670b26066847c42c278",
+      "size": 6657
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_01.n3pmesh",
+      "hash": "ba513d4dbec9b76fd97b3f83555c541a17ec8ebbb13237e167772b12d9070f62",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_02.n3pmesh",
+      "hash": "571238833810552bf41763672717cfdfcdbe2a4fcceb4851dcc2f18ca6d0628c",
+      "size": 1514
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_03.n3pmesh",
+      "hash": "d3c71e80ea0835eaf3a056222ae69d9ac5dad6df5f29e4266053c8e12288f06b",
+      "size": 1950
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_04.n3pmesh",
+      "hash": "71bb18d7336edfee36ed37fac20f81f724b1e3cf931f048e30d0da179d5a948a",
+      "size": 7530
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_05.n3pmesh",
+      "hash": "a339049c88d3db1c46d79f4bd51ed165b28fc2f106b733fc783cb4469b8b05df",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_06.n3pmesh",
+      "hash": "4f28773b20e3e6b54564cd93754bbf4fd5363789f0334361d73b69c85d2fd904",
+      "size": 202
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_07.n3pmesh",
+      "hash": "4c20d338e4c3c830893b162281a1a8c9cb91bd308156633473513a13bb65f706",
+      "size": 1322
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_08.n3pmesh",
+      "hash": "a8047242c15757b455570d600881229f793248e8839486348aab837eab283e93",
+      "size": 482
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_09.n3pmesh",
+      "hash": "49975a77e71e874df273a156e3744d81eaf1a4d417c2cab749c5ea0a02a61383",
+      "size": 3154
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_10.n3pmesh",
+      "hash": "ceb85eeac6ae61db95df7419620d6a1557a1ef57e4d51fd26a1fb208f49dabed",
+      "size": 24894
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_11.n3pmesh",
+      "hash": "7bfcbde2bf3f8575d1027540e5f933bae469cd9c35653cbec508d00d1efb2369",
+      "size": 8210
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_12.n3pmesh",
+      "hash": "97a9fe6fceb8b881928e632d63d04c38d9fcc810494c6bff55f52d1a96ea5a48",
+      "size": 3566
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_13.n3pmesh",
+      "hash": "4bcaad11ad67cf4d3c805fbb9816d0de4b25d50cbd77cfd54a711852edd33bf4",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_14.n3pmesh",
+      "hash": "dc7869bd8a6429593a70e60d6e2dc38b24e83c79f1294c2291fb53e9ba6652e7",
+      "size": 202
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_15.n3pmesh",
+      "hash": "4728cc55764ea6b9ce77cefcf2066066ab70ed7a581f80e931c07b688587f487",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_16.n3pmesh",
+      "hash": "9cc4348912aefbd3c5834aa1264e81ff6a658134690978796b8a8ad5012a0038",
+      "size": 4478
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_17.n3pmesh",
+      "hash": "c427efc905094fa6819e7c95fa6d6cd941d886843f41d20aae9bd330f22efe35",
+      "size": 1754
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_18.n3pmesh",
+      "hash": "8787fe4d3aa34bb12ed24e4a08142ea5cff72a32b29fa52d49933afc91234a58",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_19.n3pmesh",
+      "hash": "5addc3ceca2b2563527e082ce41a049315ab45e587a01f355be271c7a5dbabb4",
+      "size": 558
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_20.n3pmesh",
+      "hash": "9f73a97ef0cb805763f7e2fb2784a455a082b501a30765bc1e54e04c0e7131ba",
+      "size": 202
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_21.n3pmesh",
+      "hash": "d63500f7131547fada8325a010cbbe9e24115b1c15f621ddec2cc3b335afe345",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_22.n3pmesh",
+      "hash": "41f9ba0dbc047f4ff084f694b2dd4ba15cbed7f13bc0156f4968d477ca85daf4",
+      "size": 1550
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_23.n3pmesh",
+      "hash": "f77f3b9a756e55a1c1aaf85995b818617d6dd124c21056c6e69e45c2e96f8db4",
+      "size": 10686
+    },
+    {
+      "path": "world/OBJ/nuran_bu_01_24.n3pmesh",
+      "hash": "e6d6b970aad23ef2634d4d992f32f84d6187e09d0d43909f3994a0029e30792a",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02.n3shape",
+      "hash": "b1159ce480aa25b17d83144a247752e8abecf9bf4a1a30a617a966bc6c197167",
+      "size": 3452
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02.n3vmesh",
+      "hash": "5fec89270904627f8a87677345cc0ed7bd6a21dcef80bbf4aa4ac6df754215a4",
+      "size": 10400
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_01.n3pmesh",
+      "hash": "50b8e3deb733f658e800c397462d963fc88beb8663c3d138539e44e00c6f92cf",
+      "size": 1970
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_02.n3pmesh",
+      "hash": "67985d6b117ba3533bbf7b55502a0fecaee6cc181d26fb35373d2d0e1cdb119e",
+      "size": 3982
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_03.n3pmesh",
+      "hash": "d56ddcafdfeea3a942fbbd12d6f7dcaeae9d887ec4aa9f13eae77cd28c1a4e99",
+      "size": 202
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_04.n3pmesh",
+      "hash": "c39d397cf79c1d12b87f26454fcbb2d51442536c2bdfac9b4c4934126c0ff01d",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_05.n3pmesh",
+      "hash": "a76c1786a7dea2e90909562378e68c5a29c2f8be4bbf5d030e73d0b0fb08ab38",
+      "size": 2606
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_06.n3pmesh",
+      "hash": "a264795889ad58a3c924933cbc22abfef1e1573683b85ed3bf10cda866ecd36e",
+      "size": 5406
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_07.n3pmesh",
+      "hash": "96ef2839fe28b6e3a0e4552d3b5d79f6421b00687549b5b032aa3f9e71696a0f",
+      "size": 2302
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_08.n3pmesh",
+      "hash": "859144dab6c264618316a0891cb960f08f0b3212f3949ce6b3a586eff392f798",
+      "size": 2302
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_09.n3pmesh",
+      "hash": "4e0d5d3424606f3ac4bfcf45d647fd263bf4df7dc4f9fcc8426cce4bc00480fa",
+      "size": 20998
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_10.n3pmesh",
+      "hash": "6108b2c34b01c4c292bcd55caa8324948d3b0b7c4dc02fb368e8a2487d600311",
+      "size": 266
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_11.n3pmesh",
+      "hash": "1bb841a0b25b477f988cca85d7c33a60039f97f8af53d5acd3c682c70344f6e5",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_12.n3pmesh",
+      "hash": "a79e368369f6ace4bca09a627add66ed724b19bd862a5cbafcef80aa319f6b1d",
+      "size": 13222
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_13.n3pmesh",
+      "hash": "a15dcbf1ecb3f6ce36030483820c7c451a030eb7d6cb70c2b3c860cb82ab24fc",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_14.n3pmesh",
+      "hash": "07cf6d8e7b0aae1901d71ead4174ddb4c2cc374fa99d97240cb7a2f9e9d2b2e8",
+      "size": 2022
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_15.n3pmesh",
+      "hash": "cd2c3016c95861cde6c690df566e87bc80dd0b118aaad15cabfb6c41c69d080e",
+      "size": 5102
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_16.n3pmesh",
+      "hash": "b3a33a6882d37c69198886c15849f4041cb2398989ede834d13068301c160233",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_17.n3pmesh",
+      "hash": "10038126ceca6868edccb7bedf5828e44150620db32954d28540d33b36882819",
+      "size": 26978
+    },
+    {
+      "path": "world/OBJ/nuran_bu_02_18.n3pmesh",
+      "hash": "d6c0e0cab9f01aa32601af5cc66baf9d86a72fb7e8c40ccc2da86dd33b3efa2e",
+      "size": 27318
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03.n3shape",
+      "hash": "0bb240580729d1f42c6d8836768cfb573f51768292fef0baaae1247728498bd5",
+      "size": 3452
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03.n3vmesh",
+      "hash": "7c882e864d5fdc88d47d5ba6dd2013faec9a492e5234ad03fb2669d15049eb21",
+      "size": 10400
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_01.n3pmesh",
+      "hash": "65fc976973fda2c4c4b163f5532acb7ef3125c07bd0096f1642102f2aaaf7710",
+      "size": 1970
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_02.n3pmesh",
+      "hash": "6e1020e218c864c1941545b15c24a4e9e970a5702766b463e2399fbd87bcfeb2",
+      "size": 3982
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_03.n3pmesh",
+      "hash": "48be7d223e2f2c054f860554d388e9eea894599dfa61b0ba5c346076c5f1f840",
+      "size": 202
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_04.n3pmesh",
+      "hash": "2fd39c4de81d25e532ba551b000816755a6d89db9d8fb8989808178be9600ff5",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_05.n3pmesh",
+      "hash": "1c768ac0f9d6f78225196cd275bccfd1d1e97773c2ca0206931ef621baa4db94",
+      "size": 2606
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_06.n3pmesh",
+      "hash": "2b66e8fccae618f7e71dedee6bed9662a5873f4d81ad7113b273d9a1b79efb0f",
+      "size": 5406
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_07.n3pmesh",
+      "hash": "fe47ba1a5cd04642fb92f49626cf898a14de3faf49e33f0aa92e04c15a4207b6",
+      "size": 2302
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_08.n3pmesh",
+      "hash": "118d4369cc378f2751782edf3d065081fe20e50d0796bb6c300f8ca0bc609f5a",
+      "size": 2302
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_09.n3pmesh",
+      "hash": "10dd24a10b1377b48f818bcb166f4858c5a7c7904cfde4408a020637460e2a5e",
+      "size": 20998
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_10.n3pmesh",
+      "hash": "08185675cabf392b78fb2e336f6891e3097703459d81d7068dc9c448c3a1f17c",
+      "size": 266
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_11.n3pmesh",
+      "hash": "387a20607b105e8b10d591aa1650538442cd3f0266c17a3fad79d02f47d2555d",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_12.n3pmesh",
+      "hash": "9afe7c79a4ec8fbea8d3c050306c42e9d39e7b378381f34c3a3e149d309db545",
+      "size": 13222
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_13.n3pmesh",
+      "hash": "6148c657b5720c8e7f482b61d6153746dcd30e8b60f326af8bcc64ef95c7efb7",
+      "size": 342
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_14.n3pmesh",
+      "hash": "5a9406e51f649d57c4f10d326a2e8c0b6241e0e1da62fb8caf98d4fa85f4a58a",
+      "size": 2022
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_15.n3pmesh",
+      "hash": "09ecaf1cccb27e8d1309f4e7d70f250df17fb7c087da939549380b11b7db0bb8",
+      "size": 5102
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_16.n3pmesh",
+      "hash": "d4a3b0061ab17fcaddac97eb8c616a1f5da1a90e03ed023dd4968f9a516c39a8",
+      "size": 622
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_17.n3pmesh",
+      "hash": "11056bd75f2dae81334ca6950bac440d1261db5a6042c906ce2143cab75f521b",
+      "size": 26978
+    },
+    {
+      "path": "world/OBJ/nuran_bu_03_18.n3pmesh",
+      "hash": "7d549e05064649d0922c478935f3421754d5cbd65b25037d0e56c9083edf6a84",
+      "size": 27318
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01.n3shape",
+      "hash": "18ff9abd772e5d96a863d901c7cabcd485ac29fa7342d9462f31dd7672bdf664",
+      "size": 4380
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01.n3vmesh",
+      "hash": "45b3f0fd90b2cfe97422685f834897315a7c13d09d8e61e5bb2dd7d719e25706",
+      "size": 8566
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_01.n3pmesh",
+      "hash": "66372f64d090baa14b774a7b22b147349a0b46545de749c6f70fed38ada4b9f2",
+      "size": 1615
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_02.n3pmesh",
+      "hash": "4d37e037b67f68936c7d6c7cc79642cec31b5394549f45086236eb4c8cec1a47",
+      "size": 1183
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_03.n3pmesh",
+      "hash": "4e962b30b851b8770b471263ee854f35eb1d913abaee675f1bdb6ebb7a670d8e",
+      "size": 4183
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_04.n3pmesh",
+      "hash": "63057c5a3bd3eb771a6d7b903e2c57600af90f423cf922d95164aa9f6bc76aee",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_05.n3pmesh",
+      "hash": "5c2f75519b528e362a64f34bf56ef65ce4c20e6ef2ac71a7e3de9eae992ac1f8",
+      "size": 775
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_06.n3pmesh",
+      "hash": "bb81bae47f1ca990afb34f73ad76d155940d496bc89d6e90f1a94c6e0dc48372",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_07.n3pmesh",
+      "hash": "6a1a581a88b4604c1e9a46a5bdec84b00077c1c06eac7f735efdc0cf6dc21d08",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_08.n3pmesh",
+      "hash": "d2143dba3ccba18721d4ad9acb4b006e0c8139f7c3279b5e664a15bbcedbbb03",
+      "size": 20963
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_09.n3pmesh",
+      "hash": "b85d1b40589ffdb4448bb9f6da7d260e987a85a0833cdeae05378136fd84985f",
+      "size": 2211
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_10.n3pmesh",
+      "hash": "0452e29108e2d6d66ed2cdd2a2e9cab40f8f49d6a71ebedb19cccae08ca7da71",
+      "size": 8457
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_11.n3pmesh",
+      "hash": "c8cbbb2e3c77c0c8dbba7c600498fdb47604d3f3c8cf1e4c1a3e17197f99ff0f",
+      "size": 1919
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_12.n3pmesh",
+      "hash": "647f12953de3f845d5a9562a44aa37640905ae37522c3216ab8d43831db4b55f",
+      "size": 903
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_13.n3pmesh",
+      "hash": "a69bb0ea7b398c77256b3595b79018fd500abd325db6307d66e913b7ca04bfa3",
+      "size": 419
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_14.n3pmesh",
+      "hash": "c6e19d83e50bd022e2beca67407997ba02a08550128c879f23dd9822ef84a893",
+      "size": 1883
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_15.n3pmesh",
+      "hash": "ce879ae7b3f2472b5129b33419dcbf8c46315af3823057486869c64272bc26d5",
+      "size": 17983
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_16.n3pmesh",
+      "hash": "90f70a5fd750bb7a8e1dd47b34322d443d66d674a4c03bd47d464b891940048b",
+      "size": 1231
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_17.n3pmesh",
+      "hash": "e068bb07aded236353b1a016f1836fe329b7b0d00eaa0b18643de209c8b4ad1a",
+      "size": 2015
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_18.n3pmesh",
+      "hash": "3f8a1323e91e1c6dab3ee0e2211ec44abfddaa33a205e033639940db0361c91d",
+      "size": 495
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_19.n3pmesh",
+      "hash": "8408f6b9578f879f67f6049029132b7080c65191e5af1136cd5603a17682173b",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_20.n3pmesh",
+      "hash": "5c2d7fcce94a147391d18ccacec071bb0c1b58074e580531aabcadf17d52bd2b",
+      "size": 1259
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_21.n3pmesh",
+      "hash": "e56bd187f5abcbadb1b51834c3ff07d5db35253d367c5b33f196bbf41bfcbbc0",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_22.n3pmesh",
+      "hash": "add4a94210ab30a8d30f2cbd5ba93487fcf38be132a5d4fa7f0c1b9a72f75090",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_01_23.n3pmesh",
+      "hash": "95f46a7ce5aeff355b8f24b04345a0c8a0397759cd3860d51ffb4899345fd368",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02.n3shape",
+      "hash": "0c70f2a56164a2d28f68d141b5df261e2749cf11987b4cc80569177a098fd4cf",
+      "size": 3280
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02.n3vmesh",
+      "hash": "f35d4e4c381ca22b6245616f9d2a9ba6c649bad72dcabb855e5aec21fc0e6604",
+      "size": 19438
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_01.n3pmesh",
+      "hash": "231295f0e83871e75a596e56fa36cbe49aa4287a076a0e99d561ba8a2e006775",
+      "size": 14813
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_02.n3pmesh",
+      "hash": "0ca7638eaa525e352c72a51231bc5c51031189edb1bfb2e5e2cdefd33a108860",
+      "size": 20551
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_03.n3pmesh",
+      "hash": "41f13afe8cf5fd16d4cce4219bccf66795e5b0cf5f9a1a758921888ddc8aa73d",
+      "size": 1887
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_04.n3pmesh",
+      "hash": "73d47436cfb4900f9cf55ac0a797a9b6d8fd7cbb03bcbed8a2de8f215d6c0093",
+      "size": 1919
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_05.n3pmesh",
+      "hash": "9e85e9db60ed93581d062efc5554b831b62d6f942a712c08495ad0d0601c4afe",
+      "size": 4479
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_06.n3pmesh",
+      "hash": "eb00b4b9fe366a209cef6ffb2633a181012ea832f5fddff2ac2f1c0a4a0a3aee",
+      "size": 3799
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_07.n3pmesh",
+      "hash": "cce31b87e9dbb8059ecfe9575f8c17bf2e5076a26ff389121d723ae629542018",
+      "size": 2303
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_08.n3pmesh",
+      "hash": "2bd4488369fe78f0eb3a916cefd1c330098b32d5f13390872c9606f77a20f3ff",
+      "size": 23615
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_09.n3pmesh",
+      "hash": "17389b9f1b93accaa51a814f833577c356604cfe1b49f6f3a4fa4b6de82e450e",
+      "size": 927
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_10.n3pmesh",
+      "hash": "f1929ced6d8dc87c219f90f0b1510bc9f178a7473f984f2fe8a4518f0300c338",
+      "size": 3779
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_11.n3pmesh",
+      "hash": "69eeb4e3ec488a9a0ca77814c98b9bba68fab19530d6b6405c840e65f1da6510",
+      "size": 21107
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_12.n3pmesh",
+      "hash": "0c0a9e0f33ea8fc22102595b9fec79f91bcaa856e10f72fe299ce2143c37a13c",
+      "size": 1183
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_13.n3pmesh",
+      "hash": "e2e6794742f2d0e56da708e1ec04e7ac94bf14db262002a84d48969e2afb8277",
+      "size": 1615
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_14.n3pmesh",
+      "hash": "78a2741a8762ba38981db23ceceafc613f39182a41e4ff87ec90f881091f304b",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_15.n3pmesh",
+      "hash": "976428d0ff1191f7d86561c1e682056a66904b513c4276d4a41d7a447ac6073f",
+      "size": 2023
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_16.n3pmesh",
+      "hash": "95eabacd9387467866ba916ace55edffeae0cb2d37895f7504f9bc750625d954",
+      "size": 2479
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_17.n3pmesh",
+      "hash": "6a346d72e10c3ed8c620e7fd4297b8508ade66ec25c45fc86ad4703565fa3715",
+      "size": 1755
+    },
+    {
+      "path": "world/OBJ/nuran_obj_02_18.n3pmesh",
+      "hash": "0eb602993a96e15d5c2eb8f6e0bc9f321511aad3fa2bc4764ed344e3b3b7b7e3",
+      "size": 1359
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03.n3shape",
+      "hash": "94d711e746872b2d7e029ff879c82674679c7243c2a40e8fbb36a63c90f5672a",
+      "size": 1061
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03.n3vmesh",
+      "hash": "2a17e22fedb8b71b523a920608bc621a0921e057d4e27e2fc7c045d39bacb433",
+      "size": 538
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01.n3pmesh",
+      "hash": "e0ed009e5c440b818318c0c3d8d6200416816a9937af9e62fec6b41c8669e7c1",
+      "size": 483
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01.n3shape",
+      "hash": "961bca22570eb4756a48e8aeafb7c4f83a02c3ac5f9b1e55a1328c44f26d9a5e",
+      "size": 1082
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01.n3vmesh",
+      "hash": "89eb9b9bbe207824d159085952e6f3d6493b1445163d1d039a0851472b7fe3fd",
+      "size": 325
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01_01.n3pmesh",
+      "hash": "6be065b2b75e563840fbc5b06540bb38814544405094bbd2a3bfc566460d577b",
+      "size": 486
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01_02.n3pmesh",
+      "hash": "a17149f8220a7560ed809a015989f3d195bf3eb83cbbd1b593f3b7515d3c163e",
+      "size": 346
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01_03.n3pmesh",
+      "hash": "b57ad97e4a1d8d6c87a54d75e4f22e898438cbf2b0f44258675e43691ba1296e",
+      "size": 346
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01_04.n3pmesh",
+      "hash": "c2c59c579bb1c079169839665bc455a277c3bbeb51f3a6db24dbec46085e947e",
+      "size": 5946
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_01_05.n3pmesh",
+      "hash": "b1044e87a8f9b2c100af029adf23805a177cd843ccffbf09e043f8d1c2d30f3e",
+      "size": 206
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_02.n3pmesh",
+      "hash": "b7686001ec7c312e9501a16af15fa64115730d6f2aa1ac49892a6f62204e85a4",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_03.n3pmesh",
+      "hash": "9f90d1a44582b314aa7ff95e468568b6a24afe470f3120505f9cc88b87ccdb98",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_04.n3pmesh",
+      "hash": "bea857bf3ea5e6b0813098f7b2053d88df6959d23eb46227a47739612f248b88",
+      "size": 7063
+    },
+    {
+      "path": "world/OBJ/nuran_obj_03_05.n3pmesh",
+      "hash": "6b2e004f1627ac005b931a7ab66a79fb9b19f6ca34fdab3d35a573856dfcb3b1",
+      "size": 279
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04.n3shape",
+      "hash": "26155a894691a1e292d446373ff4ba24fe5e60cce0253ae47e85eb624bd20ca1",
+      "size": 1796
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04.n3vmesh",
+      "hash": "a085bf5e9dd808035c2b68690ec4d6f883666215e48ebf108aa9d8718ee4530f",
+      "size": 9142
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_01.n3pmesh",
+      "hash": "2154f8cf2863fbc7ca3f660126bc8cbfb00ba4053d4f9fbc1db12ac611764441",
+      "size": 1079
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_02.n3pmesh",
+      "hash": "f937860c77a9fe05758e3e895f0a841b494ab075f04101ca862cd744401d6610",
+      "size": 839
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_03.n3pmesh",
+      "hash": "323006c278f9b7642ad9a19980ab6bf3887c9f0c20f29e14ee4b0260c5b6f848",
+      "size": 1183
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_04.n3pmesh",
+      "hash": "3246ce7b7aed45ba708e768e1dae4bc57daec8e44dc0bc6e171add96333e5f00",
+      "size": 903
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_05.n3pmesh",
+      "hash": "98413cc3ca6950e5e294e7c941bc2dc7f30e6d0657a66db196da7dc1d6869534",
+      "size": 1359
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_06.n3pmesh",
+      "hash": "b82ac5f2e1ababf90136e53695ed18ffc92826d04f6fabd080fab8a87935bc87",
+      "size": 903
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_07.n3pmesh",
+      "hash": "f840600fd63cf85365f9fc910f1aa9d0a7211e82051d20c60fdd467c2cbb9737",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_08.n3pmesh",
+      "hash": "a66bb86362ea00866d407280d970b9ff359294bf39f6acc5acdb87d7ca3a2c1c",
+      "size": 13423
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_09.n3pmesh",
+      "hash": "d9460a2e4027c5d48e7bea4a38e27dc1e66b11c0d765d0cb4fa7796884a4d437",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_04_10.n3pmesh",
+      "hash": "01050aa7cf0d3ef8212fb57c5e068c266754e83add3bb6b26cddbf7a2e63c5c6",
+      "size": 839
+    },
+    {
+      "path": "world/OBJ/nuran_obj_05.n3object",
+      "hash": "68727cbc661408fbb3f591af06bc86eb9f3e8de19dfe513052dab7dcb9b7fc4a",
+      "size": 212
+    },
+    {
+      "path": "world/OBJ/nuran_obj_05.n3shape",
+      "hash": "36b2b89fa1ef4935a40b51072dc7fce6a78a77f43bfb13ab2461de40721670b8",
+      "size": 317
+    },
+    {
+      "path": "world/OBJ/nuran_obj_05.n3vmesh",
+      "hash": "2ae49ce862d450a015f7fe0167b366fae557cbe2687b45258fbd5d22100324b1",
+      "size": 681
+    },
+    {
+      "path": "world/OBJ/nuran_obj_05_01.n3pmesh",
+      "hash": "ed9dbc2a5267667c4468e78b0ec51b6d4d7ca08f0ed4b4b67c623669a09bbebb",
+      "size": 2651
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06.n3shape",
+      "hash": "bfa8750fef37b411a6a7ede115e3bb7e13916364d1ce85489598ee5499422a07",
+      "size": 1055
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06.n3vmesh",
+      "hash": "17879965e0586452b30a65b54eebb3f0ec653e499c168c365808ea63396203d0",
+      "size": 1114
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06_01.n3pmesh",
+      "hash": "dd6ada189171a43cf2ec56d73aceb0b934d558bb11d82b99a3f13d088d80c65a",
+      "size": 4263
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06_02.n3pmesh",
+      "hash": "f154bee288005e4b18cf0397cf57ddd36834a6a266e3098b0110ea3f4dc47768",
+      "size": 423
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06_03.n3pmesh",
+      "hash": "073aa655249ea3b75d65dd06069af9eecc0f00c987d6e9c6cf98bce5ad079cea",
+      "size": 775
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06_04.n3pmesh",
+      "hash": "f6236f63db8c0631adfa3f1a6afbb9960b34ab6894e239b041adb5baf08fc70b",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_06_05.n3pmesh",
+      "hash": "07ae18ec66030eff1082c2c2925dfd69ed306d932ae4f3fb59d04b0e624840da",
+      "size": 20207
+    },
+    {
+      "path": "world/OBJ/nuran_obj_07.n3shape",
+      "hash": "60f40e11ade7ad9722c9ccf20c2456e2ffdcb3c5ab760260b76b01178a971924",
+      "size": 516
+    },
+    {
+      "path": "world/OBJ/nuran_obj_07.n3vmesh",
+      "hash": "81e9fca2db4ff94831a2a80f56f54a1f2b0af71dc89403c0643d95a5c95d02ff",
+      "size": 322
+    },
+    {
+      "path": "world/OBJ/nuran_obj_07_01.n3pmesh",
+      "hash": "6b747918be693cbb29bbbec3665b3063971af6c962e99f302fb4153094a6aaf6",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_07_02.n3pmesh",
+      "hash": "8ac17e3241140b74fa51722367d442d3b60103c6e993240469ed0ebcc8d91550",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_08.n3shape",
+      "hash": "e5a1c16ecc9210e34277a3a2272d4d917dc78b88bf5426487d619180d37a7ee3",
+      "size": 516
+    },
+    {
+      "path": "world/OBJ/nuran_obj_08.n3vmesh",
+      "hash": "3729ce1a07f811e6125016b5c6f7756a48a86e74c907a8d3ba7bf5f2c86aaada",
+      "size": 322
+    },
+    {
+      "path": "world/OBJ/nuran_obj_08_01.n3pmesh",
+      "hash": "4ac24542ed9f073268a549a679a5829d352c3129cb9281037ff554d528219844",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_08_02.n3pmesh",
+      "hash": "87c103c25cb02d4db5363598324d7f1211a026f53c26effc9597259a6a5235c1",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_09.n3shape",
+      "hash": "d26a6403549d660925cf201c7944ef50a5fcba5030ed1cb00d07ad2cfb93dd70",
+      "size": 700
+    },
+    {
+      "path": "world/OBJ/nuran_obj_09.n3vmesh",
+      "hash": "13af14a8e12391054eb7605b79860a68093c2186e9603b4a77e77d78ccb11bae",
+      "size": 250
+    },
+    {
+      "path": "world/OBJ/nuran_obj_09_01.n3pmesh",
+      "hash": "6ec8cf45979472c8361b1f854b122d80483370ca3277223b0d8e6a68492d9683",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_09_02.n3pmesh",
+      "hash": "27ac32ff4da99be2d19645c41a636491c390a8f66f47a1a962be7815fde736a6",
+      "size": 2163
+    },
+    {
+      "path": "world/OBJ/nuran_obj_09_03.n3pmesh",
+      "hash": "cd68683f49132fae8b508d14d34b32f346a111fda12b1bb926aeca47d1515e2e",
+      "size": 1043
+    },
+    {
+      "path": "world/OBJ/nuran_obj_10.n3shape",
+      "hash": "dac46617a2c418898cdec7d71481a39f53f6033a58d5d32cc69d89e00984f4d7",
+      "size": 516
+    },
+    {
+      "path": "world/OBJ/nuran_obj_10.n3vmesh",
+      "hash": "0053e0ce6d54fa6cb90a54b62d4b715fb312fe69a295df3dc62656a8640b0cb0",
+      "size": 610
+    },
+    {
+      "path": "world/OBJ/nuran_obj_10_01.n3pmesh",
+      "hash": "2ca441269cd2c1b2c4194aa7b5412e93ea86f96f521bf74e41393a39225d63a4",
+      "size": 1043
+    },
+    {
+      "path": "world/OBJ/nuran_obj_10_02.n3pmesh",
+      "hash": "10e397580379efad384e14b3df0ab217a797f4931658e454b7420422aa63fdaa",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_11.n3shape",
+      "hash": "892b8848e9cf4055d254fab7ba357a5b7981fc4fa0291074877087a340062611",
+      "size": 516
+    },
+    {
+      "path": "world/OBJ/nuran_obj_11.n3vmesh",
+      "hash": "ab945ec1fcd2907ba2142fe85890908c257856c124c163692852931cbdb7a14c",
+      "size": 610
+    },
+    {
+      "path": "world/OBJ/nuran_obj_11_01.n3pmesh",
+      "hash": "e9f6f1a5695423897d19b227e49344e09dff2aa266afb3b1bb54347cdd18d568",
+      "size": 1043
+    },
+    {
+      "path": "world/OBJ/nuran_obj_11_02.n3pmesh",
+      "hash": "0df56fcc7db5eb8d302d7bfed9b97f6fdedf6cb8f0e9ef3681099249bf0b9c1f",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_12.n3shape",
+      "hash": "2e3c9c047ff9ab7b9e96905d633ac7612b994a88e10e6ec2ad6930981fa25a11",
+      "size": 887
+    },
+    {
+      "path": "world/OBJ/nuran_obj_12.n3vmesh",
+      "hash": "5bd371d0508e87ed58a428a77d956fe6fccf60f21ccd4896bf45d880d248e9d5",
+      "size": 898
+    },
+    {
+      "path": "world/OBJ/nuran_obj_12_01.n3pmesh",
+      "hash": "99644a2a926df0aefc22887e9cc6494f8ba017772df65fe762e061f019390711",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_12_02.n3pmesh",
+      "hash": "97b88a9830cf150da46ae91e3dd67e7fc64031415d0f4c5a0c422debda606f71",
+      "size": 2303
+    },
+    {
+      "path": "world/OBJ/nuran_obj_12_03.n3pmesh",
+      "hash": "e19f1f8dbc65aff84ed217e919d41b22cd648cd6cd14545a0a66c3bde1ade09f",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_12_04.n3pmesh",
+      "hash": "0b3d051d1c1ead8b75276d47c069a9a306c07043e339636f1a93545c39d9549c",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13-1.n3shape",
+      "hash": "a2c644e29c0ac733688c4fa6f5c643414c4e2568731fa2e8f0c98ac4ffcd36cb",
+      "size": 690
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13-1.n3vmesh",
+      "hash": "17664899264b45c343738a53a30693a0a009b7ab126d7fcb5f617004e31c5bea",
+      "size": 468
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13-1_01.n3pmesh",
+      "hash": "39b8b9fdd7b5ac2cc369663fdd870ddced4148d15d1ae0c8c5ffb52f3ca028b3",
+      "size": 17597
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13-1_02.n3pmesh",
+      "hash": "c622dce29b43e004247e5524340db6800567e6e46baa1b35cc81cece08ea0c8f",
+      "size": 8197
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13-1_03.n3pmesh",
+      "hash": "76db2105bd45eda4db5b7c46c2f3bb01ecbdb207872fadb15e19acde2e9b8ebc",
+      "size": 1655
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13.n3shape",
+      "hash": "6ed9f3b3ca624980b781a01a42d5f0802e07c469851221a81b0e7c1802473495",
+      "size": 680
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13.n3vmesh",
+      "hash": "77261431797b8d223cce0f26724f2d8b0c47c88a25fe94566725354303a4d49c",
+      "size": 466
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13_01.n3pmesh",
+      "hash": "58e2ea4b9785e6f92c1b751a44cd4a46f5ef75c33a8cebdc04117a015352484b",
+      "size": 17595
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13_02.n3pmesh",
+      "hash": "7f26c7c001397a9f3a44ac87466fbf2c0bd5620d6e892ad3c97f2e8b95133eec",
+      "size": 8195
+    },
+    {
+      "path": "world/OBJ/nuran_obj_13_03.n3pmesh",
+      "hash": "6803983bae3eeb2daae4e1bd20e61c22b4651f2fa6a3397bd75694b3cc853c36",
+      "size": 1653
+    },
+    {
+      "path": "world/OBJ/nuran_obj_17.n3object",
+      "hash": "d9d65c329196e66d05fc2ae3dd1d308c765187cc6a40f7903681e9f912b51e87",
+      "size": 212
+    },
+    {
+      "path": "world/OBJ/nuran_obj_17.n3shape",
+      "hash": "82c449ff049d0226cc113dfb3c253a810cf7760effc7aca78be20b49578fa7cf",
+      "size": 314
+    },
+    {
+      "path": "world/OBJ/nuran_obj_17.n3vmesh",
+      "hash": "b9573db682231cc163cef22f93a6673a8027bf34c7a6841e99ef873aabf3b1ed",
+      "size": 1186
+    },
+    {
+      "path": "world/OBJ/nuran_obj_17_01.n3pmesh",
+      "hash": "3dd045cf9e13dd8a2c37b705014ff99c1b3c507d7d3b94c712a8cc812da5f5d2",
+      "size": 4151
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18.n3shape",
+      "hash": "5b7254532f999ce57f9e7e1a97cef1fa4024b0cd5dedf3fcc9b87cfa1fa16b52",
+      "size": 2163
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18.n3vmesh",
+      "hash": "bc01bc3ec4de4a65ce758e28cead95c72e35d6851ede2456c7fc7facb85e46c3",
+      "size": 10473
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_01.n3pmesh",
+      "hash": "c94e36eff2068ec34d694375a0e08a6f10b457f3e1c7eec21eaec1c8501746d4",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_02.n3pmesh",
+      "hash": "cb4dcb5801afbce26bad5488f4b11711602fda8b51a8a0643c6947940b8959f7",
+      "size": 903
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_03.n3pmesh",
+      "hash": "46d5a2f42d3dbd1f51b52dc09e7750f80accf883b0d93115d49efb8d48563d3d",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_04.n3pmesh",
+      "hash": "103edbb122cbaafea277d957d9d79da6bb36a1fb2981141045662ab8fc628b7c",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_05.n3pmesh",
+      "hash": "36a1687f8bbc4c0cc230768eb252d50aff8fbd4ceb4f0c37e2c014b0cda753c4",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_06.n3pmesh",
+      "hash": "cbfaf040ca5b8f4928b20abce8a317ed20826babcb262bbcdc467c5ce7d1d22b",
+      "size": 12987
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_07.n3pmesh",
+      "hash": "8852529dcaa6519ad9d28a88fbdee2642b6873e149409f2d99235b097d74ada2",
+      "size": 2811
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_08.n3pmesh",
+      "hash": "78d3d89fde99df8de652777d81f63d20a00089740c3624f6ceec2fc41f13138a",
+      "size": 4359
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_09.n3pmesh",
+      "hash": "3ea8f6dda4628e932d35f5b7272c0d2530495f0b6e305ed9d0654d817c0cd9cd",
+      "size": 4543
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_10.n3pmesh",
+      "hash": "e5d5c8d8f86c860fc3dcdd7a053cef9bb5a0991c66eb95d64ede28278fafb43b",
+      "size": 18599
+    },
+    {
+      "path": "world/OBJ/nuran_obj_18_11.n3pmesh",
+      "hash": "877a6a912cb1b29ab6c1f51bb4c253b6cc3c7f52154a4ce962e5d36bb3eeab7d",
+      "size": 343
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19.n3shape",
+      "hash": "7ca9b6dbb900beb1e3305dfc049f5e4f0226db2ce9d16a011657852c164c29c2",
+      "size": 1432
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19.n3vmesh",
+      "hash": "f3c3ac120055aba24fae90b3f442cd54f86dae3ddaeffd8150a127da058012e7",
+      "size": 393
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_01.n3pmesh",
+      "hash": "c64415897b3fc6f3bd00528a065f8c6f388ca36bb9fbd29e35550c0236f74579",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_02.n3pmesh",
+      "hash": "6b8103bf5633110900375410d76b43b195bd94c4aa77c3de6a79596be70010e3",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_03.n3pmesh",
+      "hash": "14476fe13ceb33e6ac0afc2a1c5d351a2e2634bc3d16a11a4a220d4e8a22e2d2",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_04.n3pmesh",
+      "hash": "1e50e2ef64e7762805f37418039ff44d96a0fa53dbd272e64f2440a2e4e91d13",
+      "size": 1055
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_05.n3pmesh",
+      "hash": "8b887b05c9864794675c2793ed318a72449ddcf1e2bdfd0a66b9e333ba24faa0",
+      "size": 203
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_06.n3pmesh",
+      "hash": "3fe17b006f67f5173dc667eba5dfa5d28f2cf8f19aa29db0bb014d4e00d5c699",
+      "size": 4823
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_07.n3pmesh",
+      "hash": "eb9b5c223d9ea35d77fb80bf6fa169a7a2c7c4e1bc1bd7c10d7e5d225e6a21bc",
+      "size": 623
+    },
+    {
+      "path": "world/OBJ/nuran_obj_19_08.n3pmesh",
+      "hash": "1c55829c4d32efd6dcddcc8c0139f7b13324b8eb2d586c84ff45d11e2aba800f",
+      "size": 623
     }
   ]
 }
