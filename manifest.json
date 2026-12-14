@@ -257,8 +257,8 @@
     },
     {
       "path": "data/tb_ItemMakingPI.tbl",
-      "hash": "d2faa5ad09adf99e04e7b8af66feb66d25e73c8caaa9964d4e08ce2d29a1d5ac",
-      "size": 7256
+      "hash": "56b0cfbda11b43a492a464aa71da48916953f1cec7ddf85b792fb61646e08bcb",
+      "size": 7292
     },
     {
       "path": "data/tb_ItemMelting.tbl",
@@ -277,8 +277,8 @@
     },
     {
       "path": "data/tb_ItemTable_Normal.tbl",
-      "hash": "a51199d445c91c4b9ffb97a4a46d5e4729bc50a7025a13f44f336684aeafd68e",
-      "size": 12770395
+      "hash": "8c04f11cf384d82fa5fff40461eedaffb8a035a93f8a9f5aa00cf1b184ae4c91",
+      "size": 12770379
     },
     {
       "path": "data/tb_ItemTable_Normal_bckp.tbl",
